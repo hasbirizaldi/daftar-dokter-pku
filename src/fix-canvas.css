@@ -1,0 +1,18 @@
+/* FIX html2canvas SHIFTING */
+
+/* line-height harus normal */
+* {
+  line-height: normal !important;
+}
+
+/* Pastikan font sudah stabil */
+html,
+body {
+  -webkit-font-smoothing: antialiased;
+  font-smooth: always;
+}
+
+/* Prevent layout shift */
+#capture {
+  transform: translateZ(0);
+}
